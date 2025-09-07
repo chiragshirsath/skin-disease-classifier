@@ -388,7 +388,6 @@ def about_page():
         ## 📚 Dataset & Training Process
         
         ### Dataset Information
-        - **Source**: Kaggle Machine Learning Wing Axios Cup 2 Competition
         - **Total Classes**: 13 different skin lesion types
         - **Image Resolution**: Resized to 150x150 pixels for consistency
         - **Data Split**: 80% training, 20% validation using stratified sampling
